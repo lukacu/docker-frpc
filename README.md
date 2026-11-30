@@ -1,19 +1,6 @@
 Docker container for automatically configuring FRP client using docker-gen.
 
-The image includes frpc v0.72.0. Upstream recommends upgrading frps before frpc;
-see the [frp compatibility policy](https://github.com/fatedier/frp/releases/tag/v0.69.0)
-when using different client and server versions.
-
-## Publishing
-
-Set the GitHub variable `DOCKERHUB_REPOSITORY` to your Docker Hub `namespace/repository`,
-and the secrets `DOCKERHUB_USERNAME` and `DOCKERHUB_TOKEN` to credentials with push access.
-
-Push a version tag such as `v0.65.0` to publish an image with the same tag. Alternatively,
-run **Publish Docker image** from the Actions tab with a branch or tag and an image tag.
-The FRP version is set in the Dockerfile.
-
-Environment configuration:
+## Environment configuration:
 
  * `FRPC_SERVER_ADDRESS` - connect to FRP server address, defaults to 127.0.0.1
  * `FRPC_SERVER_PORT` - connect to FRP server port, defaults to 7000
@@ -57,3 +44,12 @@ Additionally, health check on ports can be disabled using:
 Optionally, email notification of the assigned ports can be actived (using LinkNotification plugin on FRP server) by setting:
 
 * `frp.notify_email` - set to email that will recieve notification of the assigned ports
+
+## Publishing
+
+Set the GitHub variable `DOCKERHUB_REPOSITORY` to your Docker Hub `namespace/repository`,
+and the secrets `DOCKERHUB_USERNAME` and `DOCKERHUB_TOKEN` to credentials with push access.
+
+Push a version tag such as `v0.65.0` to publish an image with the same tag. Alternatively,
+run **Publish Docker image** from the Actions tab with a branch or tag and an image tag.
+The FRP version is set in the Dockerfile.
