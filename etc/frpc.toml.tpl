@@ -95,7 +95,7 @@ secretKey = "{{ $secret_key }}"
 remotePort = 0
 {{ end }}
 {{ if $healthcheck }}
-healthCheck.type = "{{ $service_type }}"
+healthCheck.type = "tcp"
 healthCheck.timeoutSeconds = 3
 healthCheck.intervalSeconds = 60
 {{ end }}

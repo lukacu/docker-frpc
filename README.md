@@ -1,5 +1,9 @@
 Docker container for automatically configuring FRP client using docker-gen.
 
+The image includes frpc v0.72.0. Upstream recommends upgrading frps before frpc;
+see the [frp compatibility policy](https://github.com/fatedier/frp/releases/tag/v0.69.0)
+when using different client and server versions.
+
 Environment configuration:
 
  * `FRPC_SERVER_ADDRESS` - connect to FRP server address, defaults to 127.0.0.1
