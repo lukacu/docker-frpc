@@ -1,5 +1,9 @@
 Docker container for automatically configuring FRP client using docker-gen.
 
+The image includes frpc v0.72.0. Upstream recommends upgrading frps before frpc;
+see the [frp compatibility policy](https://github.com/fatedier/frp/releases/tag/v0.69.0)
+when using different client and server versions.
+
 ## Publishing
 
 Set the GitHub variable `DOCKERHUB_REPOSITORY` to your Docker Hub `namespace/repository`,
