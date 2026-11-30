@@ -4,6 +4,15 @@ The image includes frpc v0.72.0. Upstream recommends upgrading frps before frpc;
 see the [frp compatibility policy](https://github.com/fatedier/frp/releases/tag/v0.69.0)
 when using different client and server versions.
 
+## Publishing
+
+Set the GitHub variable `DOCKERHUB_REPOSITORY` to your Docker Hub `namespace/repository`,
+and the secrets `DOCKERHUB_USERNAME` and `DOCKERHUB_TOKEN` to credentials with push access.
+
+Push a version tag such as `v0.65.0` to publish an image with the same tag. Alternatively,
+run **Publish Docker image** from the Actions tab with a branch or tag and an image tag.
+The FRP version is set in the Dockerfile.
+
 Environment configuration:
 
  * `FRPC_SERVER_ADDRESS` - connect to FRP server address, defaults to 127.0.0.1
